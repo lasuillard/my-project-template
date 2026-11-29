@@ -6,7 +6,7 @@
 My project starter template with Dev Container.
 
 <!-- TODO(bootstrap): You can remove all lines below once bootstrapped the template, because it would be useless -->
-## 🚀 Features
+## Features
 
 This repository is a project template for use with GitHub, GitHub Copilot, and Visual Studio Code.
 
@@ -20,7 +20,7 @@ This repository is a project template for use with GitHub, GitHub Copilot, and V
   - [Codecov](https://about.codecov.io/) to upload test results and code coverage
   - [Renovate](https://docs.renovatebot.com/) to automatically manage your dependencies
 
-### 🤖 Bootstrap Prompt
+### Bootstrap Prompt
 
 You can use the prompt below to bootstrap your project with AI. Instruct the agent to use the [#bootstrap.prompt.md](.github/prompts/bootstrap.prompt.md) prompt when creating the repository or after creating it from this template.
 
