@@ -10,8 +10,8 @@ dependencies = ["fastapi[standard]~=0.163.2"]
 dev = [
     "coverage~=7.17.0",
     "factory-boy~=3.3.3",
-    "faker~=40.43.0",
-    "pytest~=9.1.1",
+    "faker~=40.54.0",
+    "pytest~=9.2.0",
     "pytest-cov~=7.1.0",
     "pytest-sugar~=1.1.1",
     "ruff~=0.17.3",
